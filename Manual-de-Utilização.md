@@ -88,4 +88,6 @@ Posteriormente podem ser adicionados ao projeto novos:
 Alunos podem ser cadastrados na aba **Participantes**
 
 Entrando na opção **Alunos** e então **Novo Aluno**
+
+Após cadastrado, um aluno pode ser inserido em um Projeto.
 #### Relatórios
