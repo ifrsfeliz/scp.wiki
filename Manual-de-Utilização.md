@@ -85,4 +85,7 @@ Posteriormente podem ser adicionados ao projeto novos:
 * Relatórios
 
 #### Alunos
+Alunos podem ser cadastrados na aba **Participantes**
+
+Entrando na opção **Alunos** e então **Novo Aluno**
 #### Relatórios
